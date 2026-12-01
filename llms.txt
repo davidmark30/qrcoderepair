@@ -1,0 +1,24 @@
+# Toolsque QR Code Repair
+
+> A free browser-based tool for repairing damaged, torn, scratched, or incomplete QR codes. Rebuild missing squares, recover the encoded link, and download a clean PNG. No image upload is required.
+
+## Canonical URL
+https://qrcoderepair.vercel.app/
+
+## What this page offers
+- Repair damaged QR codes online for free.
+- Rebuild missing or unreadable QR code squares.
+- Recover the link or text encoded in a QR code.
+- Download a clean, scannable QR code PNG.
+- Process QR codes locally in the browser without uploading images.
+
+## Best for
+- Recovering a QR code from a torn label, package, receipt, or printed sign.
+- Reading a QR code with damaged finder patterns or missing modules.
+- Creating a clean replacement QR code after recovery.
+
+## Language
+English
+
+## Last updated
+2026-12-02
